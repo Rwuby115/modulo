@@ -1,0 +1,29 @@
+================================================================================
+          CÓMO EJECUTAR EL ARCHIVO nombre-del-archivo.sh
+================================================================================
+
+Este archivo es un script de shell (.sh) y se puede ejecutar en Linux
+
+1. Abre la terminal
+2. Ve a la carpeta donde está el script:
+
+   cd /ruta/a/la/carpeta
+   # Ejemplo:
+   cd ~/Descargas/scripts
+   cd Desktop/carpeta-proyecto
+
+3. Dale permisos de ejecución (solo necesitas hacerlo una vez):
+
+   chmod +x nombre-del-archivo.sh
+
+   Ejemplo:
+
+    chmod +x 1-Hola-mundo.sh
+
+4. Ejecuta el script de alguna de estas formas:
+
+   ./nombre-del-archivo.sh
+   bash nombre-del-archivo.sh
+
+   # Si quieres ejecutarlo con sudo (cuando necesite permisos de root):
+   sudo ./nombre-del-archivo.sh
